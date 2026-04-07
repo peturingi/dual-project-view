@@ -1,0 +1,19 @@
+<idea-plugin>
+    <id>dk.ingi.idea.dual-project-view</id>
+    <name>Dual Project View</name>
+    <vendor>Ingi</vendor>
+
+    <description><![CDATA[
+        Adds a second, independent Project tool window.
+        Same tree, icons, expand/collapse, and double-click-to-open as the built-in Project view.
+        ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.lang</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow id="Project Explorer" anchor="right"
+                    icon="AllIcons.Toolwindows.ToolWindowProject"
+                    factoryClass="dk.ingi.idea.dualprojectview.DualProjectViewToolWindowFactory"/>
+    </extensions>
+</idea-plugin>
